@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom, #add8e6, #d6c8f0, #f8c8dc);
+}
+
+.todo-app {
+  width: 500px;
+}
+
+h1 {
+  color: #7b2cbf;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.form {
+  width: 100%;
+}
+
+.svg-inline--fa {
+  margin-left: 10px;
+}
+
+.input-container {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.edit-container {
+  display: flex;
+  align-items: center;
+}
+
+.input-field {
+  padding: 0.75rem 1rem;
+  outline: none;
+  border-radius: 5px;
+  background-color: transparent;
+  border-color: #7b2cbf;
+  color: black;
+  width: 80%;
+  font-weight: 500;
+}
+
+.input-field::placeholder {
+  color: black;
+}
+
+
+.button {
+  padding: 0.75rem 1rem;
+  height: 100%;
+  width: 18%;
+  background-color: #7b2cbf;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-left: 2%;
+}
+
+.button:hover {
+  box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24), 0 17px 50px 0 rgba(0, 0, 0, 0.19);
+}
+
+.edit-icon,
+.delete-icon {
+  cursor: pointer;
+}
+
+.todo-list {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid #7b2cbf;
+  padding: 0.75rem 1rem;
+  margin: 7px 0;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+@media only screen and (max-width: 600px) {
+  .App {
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 95vw;
+  }
+}
